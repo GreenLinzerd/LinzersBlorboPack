@@ -1,2 +1,3 @@
-# LinzersBlorboPack
-Balatro texture pack featuring OCs by GreenLinzerd. Based on code written by SeSebasti.
+Balatro texture pack featuring original characters (albeit some of which are based on Pokémon, and one of which is based on Fallout). Replaces 104 Jokers (103 unique sprites plus Wee Joker), 6 booster packs, 5 spectral cards, 6 vouchers, 4 tags, all 4 seals, and a few miscellaneous textures.
+
+Prerequisites: [Steamodded](https://github.com/Steamodded/smods), [Lovely](https://github.com/ethangreen-dev/lovely-injector/) and [Malverk](https://github.com/Eremel/Malverk). Alternatively, extract the textures and install them to the game manually with 7-Zip (this is required for the ui_assets texture as Malverk doesn't recognise it).
