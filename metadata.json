@@ -1,0 +1,16 @@
+{
+    "id": "GreenLinzerdTxtPak",
+    "name": "Linzer's Blorbo Pack",
+    "display_name": "GreenLinzerd Texture Pack",
+    "author": [
+        "GreenLinzerd",
+	"SeSebasti (original code)"
+    ],
+    "description": "Texture pack featuring characters and designs by GreenLinzerd",
+    "prefix": "gltp",
+    "main_file": "main.lua",
+    "badge_colour": "4AB390",
+    "badge_text_colour": "FFFFFF",
+    "version": "1.0.0",
+    "dependencies": ["malverk"],
+}
